@@ -1,4 +1,4 @@
-import {norm,LD,linkedUid,roster,pickFor,noConf,standings} from './scoring.js';
+import {norm,LD,linkedUid,roster,pickFor,noConf,standings} from '../public/scoring.js';
 let S;
 export const useState=s=>{S=s};
 /* ---------- Google Sheet link ---------- */
