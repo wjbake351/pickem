@@ -1,0 +1,10 @@
+{
+  "name": "pickem",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-01-01",
+  "assets": { "directory": "./public", "binding": "ASSETS", "run_worker_first": ["/api/*", "/_blob/*"] },
+  "durable_objects": { "bindings": [{ "name": "PICKEM", "class_name": "Pickem" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Pickem"] }],
+  "triggers": { "crons": ["*/5 * * * *"] },
+  "observability": { "enabled": true }
+}
